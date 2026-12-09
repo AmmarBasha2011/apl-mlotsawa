@@ -1,20 +1,20 @@
 {
-  "name": "mlotsawa",
-  "package": "mlotsawa",
-  "version": "1.0.0",
-  "title": "مكتبة mlotsawa — مكتبة mlotsawa للغة APL للغة APL",
-  "description": "مكتبة mlotsawa للغة APL. كلمات عربية للغة APL تلف حزمة mlotsawa.",
-  "entry": "mlotsawa_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mlotsawa"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mlotsawa"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mlotsawa"
+ "name": "mlotsawa",
+ "package": "mlotsawa",
+ "version": "1.0.0",
+ "title": "مكتبة mlotsawa للغة APL",
+ "description": "مكتبة mlotsawa للغة APL. كلمات عربية للغة APL تلف حزمة mlotsawa.",
+ "entry": "mlotsawa_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mlotsawa"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mlotsawa"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mlotsawa"
 }
