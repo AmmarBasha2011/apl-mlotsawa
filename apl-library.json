@@ -3,7 +3,7 @@
  "package": "mlotsawa",
  "version": "1.0.0",
  "title": "مكتبة mlotsawa للغة APL",
- "description": "مكتبة mlotsawa للغة APL. كلمات عربية للغة APL تلف حزمة mlotsawa.",
+ "description": "ترجمة النصوص التبتية الكلاسيكية ونقل حروفها بأسماء عربية: المترجم والناقل.",
  "entry": "mlotsawa_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
